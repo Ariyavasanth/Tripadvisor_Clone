@@ -511,7 +511,7 @@ body {
   background-color:#F2ECF9;
   display: flex;
   flex-direction: column;
-  padding: 0rem 1.5rem 1.5rem 1.5rem;
+  padding: 1.5rem;
   justify-content: center;
   align-items: center;
 }
@@ -521,26 +521,21 @@ body {
   line-height: 1.4;
 }
 
-.sponser__caption__sponser_name_mobile{
-  display: flex;
-  gap:0.625rem;
-  padding:0.623rem 0rem;
-  margin-right:384px;
-  flex-wrap: nowrap;
-}
+
 
 .sponser__caption__sponser_name_mobile img{
-  flex-grow: 2;
+  flex-grow: 0;
 }
 
 .sponser__caption__sponser_name_mobile__sponsered{
-  flex-grow: 2;
+  flex-grow: 0;
   flex-wrap: nowrap;
   flex-shrink: 0;
 }
 
 .sponser__caption__sponser_name{
-  display: none ;
+  display:flex;
+  gap:0.625rem;
 }
 
 .sponsered_by{
@@ -779,9 +774,6 @@ body {
     
   }
 
-  .sponser__caption__sponser_name_mobile{
-    display: none;
-  }
   
   .sponser__caption{
     padding:1rem 0rem;
@@ -799,11 +791,15 @@ body {
     margin-bottom: 1rem;
   }
   
-  .sponser__caption button{
-    background-color: black;
-    color:white ;
-    border-radius:30px;
-    padding:0.625rem 1rem;
+  
+
+  .sponser__caption__sponser_name{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:0.625rem;
+    
   }
 
   /*footer*/
